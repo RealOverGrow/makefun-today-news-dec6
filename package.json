@@ -1,0 +1,12 @@
+{
+  "name": "makefun-today-news-dec6",
+  "version": "1.0.0",
+  "description": "Today's News in One Image — Sunday 6 December 2026 front page (make.fun bounty entry)",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "render": "python3 tools/render.py",
+    "start": "node main.ts"
+  }
+}
